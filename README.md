@@ -49,12 +49,10 @@ The aim is to design and simulate a 2:1 multiplexer (MUX) using Synopsys EDA too
 
 
 ### 2. Schematic of 2:1 MUX
-
-
-
-
 <img width="994" height="625" alt="WhatsApp Image 2026-10-29 at 3 12 55 PM" src="https://github.com/user-attachments/assets/978360f3-72ca-4b4d-9e10-a83b9570f685" />
 
+
+  
 
 ### 3. Transient Response Setup
 
